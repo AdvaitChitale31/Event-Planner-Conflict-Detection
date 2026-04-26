@@ -21,3 +21,6 @@ Conflict occurs when:
 - JavaScript
 
 ## 📂 Project Structure
+
+## 🌐 Live Demo
+https://advaitchitale31.github.io/Event-Planner-Conflict-Detection/
