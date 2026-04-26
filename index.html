@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Planner with Conflict Detection</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="orb orb-one" aria-hidden="true"></div>
+      <div class="orb orb-two" aria-hidden="true"></div>
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Schedule Simulation Studio</p>
+          <h1>Event Planner with Conflict Detection</h1>
+          <p class="intro">
+            Browse predefined events, add a new event through the UI form, and
+            instantly visualize every time overlap across the schedule.
+          </p>
+        </div>
+        <nav class="top-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="#/events">Event List</a>
+          <a class="nav-link" href="#/add">Add Event</a>
+        </nav>
+      </header>
+
+      <main id="app" class="app-frame" aria-live="polite"></main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
